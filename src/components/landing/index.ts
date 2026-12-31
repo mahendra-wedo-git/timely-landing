@@ -1,0 +1,10 @@
+export { LandingPage } from "./landing-page";
+export { LandingNavbar } from "./navbar";
+export { HeroSection } from "./hero-section";
+export { ModuleSlider } from "./module-slider";
+export { BentoFeatures } from "./bento-features";
+export { DesktopDownloadSection } from "./desktop-download-section";
+export { FaqSection } from "./faq-section";
+export { CtaSection } from "./cta-section";
+export { LandingFooter } from "./footer";
+export * from "./types";

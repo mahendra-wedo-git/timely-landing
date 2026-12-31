@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", Roboto, sans-serif;
+  }
+
+  :root,
+  [data-theme="light"] {
+    color-scheme: light;
+
+    --color-primary-10: 236, 241, 255;
+    --color-primary-20: 217, 228, 255;
+    --color-primary-100: 63, 118, 255;
+    --color-primary-200: 57, 106, 230;
+    --color-primary-300: 50, 94, 204;
+
+    --color-background-100: 255, 255, 255;
+    --color-background-90: 245, 245, 245;
+    --color-background-80: 232, 232, 232;
+
+    --color-text-100: 23, 23, 23;
+    --color-text-200: 58, 58, 58;
+    --color-text-300: 85, 80, 82;
+    --color-text-400: 163, 163, 163;
+
+    --color-border-100: 245, 245, 245;
+    --color-border-200: 229, 229, 229;
+    --color-border-300: 212, 212, 212;
+    --color-border-400: 185, 185, 185;
+  }
+
+  [data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-primary-10: 236, 241, 255;
+    --color-primary-20: 217, 228, 255;
+    --color-primary-100: 63, 118, 255;
+    --color-primary-200: 57, 106, 230;
+    --color-primary-300: 50, 94, 204;
+
+    --color-background-100: 21, 20, 20;
+    --color-background-90: 27, 25, 26;
+    --color-background-80: 44, 44, 44;
+
+    --color-text-100: 229, 229, 229;
+    --color-text-200: 163, 163, 163;
+    --color-text-300: 206, 203, 204;
+    --color-text-400: 82, 82, 82;
+
+    --color-border-100: 34, 34, 34;
+    --color-border-200: 38, 38, 38;
+    --color-border-300: 46, 46, 46;
+    --color-border-400: 58, 58, 58;
+  }
+
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    background-color: rgb(var(--color-background-100));
+    color: rgb(var(--color-text-100));
+  }
+}
